@@ -1,0 +1,28 @@
+{
+  "name": "株式会社SHOUEI | 神戸・広島の不動産・建築",
+  "short_name": "SHOUEI",
+  "description": "TOTAL PLANNER FOR YOUR REAL ESTATE。広島本社・神戸支店の二拠点から、不動産・建築の総合力で地域と人をつなぎます。",
+  "lang": "ja",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0a1a35",
+  "theme_color": "#0a1a35",
+  "categories": ["business", "lifestyle"],
+  "icons": [
+    {
+      "src": "assets/img/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/img/logo-sphere.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
